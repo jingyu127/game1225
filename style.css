@@ -1,0 +1,10 @@
+/* 移除所有預設邊界和捲軸，讓畫布填滿整個視窗 */
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; 
+}
+/* 確保畫布是塊級元素，移除可能出現的空白 */
+canvas {
+    display: block; 
+}
